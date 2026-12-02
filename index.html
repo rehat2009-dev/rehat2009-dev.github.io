@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gjenfunn – Lost it? Get it back.</title>
+<meta name="description" content="QR stickers for your stuff. If someone finds it, they scan the code and you get a message.">
+<meta name="theme-color" content="#030c22">
+<meta property="og:title" content="Gjenfunn – Lost it? Get it back.">
+<meta property="og:description" content="QR stickers for your stuff. If someone finds it, you get a message.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23030c22'/%3E%3Cpath d='M32 9a17 17 0 0 0-17 17c0 12.6 17 29 17 29s17-16.4 17-29A17 17 0 0 0 32 9z' fill='%230b7cf5'/%3E%3Ccircle cx='32' cy='26' r='6.5' fill='%23030c22'/%3E%3C/svg%3E">
+<style>
+html,body{margin:0;height:100%;background:#030c22;overflow:hidden}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block;background:#030c22}
+.reserve{position:fixed;inset:auto 0 24px;text-align:center;font:600 15px system-ui,sans-serif}
+.reserve a{color:#4aa3ff}
+</style>
+</head>
+<body>
+<iframe id="app" title="Gjenfunn" allow="camera; clipboard-write"></iframe>
+<noscript><p class="reserve"><a href="https://script.google.com/macros/s/AKfycbzx7q-G3D3A12FFZtTUoOxz7x2-C_67Pdpos9Kj-T38Y9J3gEdi1heh_fQsQcOmuH9gaw/exec">Open Gjenfunn</a></p></noscript>
+<script>
+// Appen ligger hos Google. Denne siden viser den uten Google-linjen øverst,
+// og sender med ?t=KODE, ?eier=... osv. fra adresselinjen.
+var APP = 'https://script.google.com/macros/s/AKfycbzx7q-G3D3A12FFZtTUoOxz7x2-C_67Pdpos9Kj-T38Y9J3gEdi1heh_fQsQcOmuH9gaw/exec';
+document.getElementById('app').src = APP + location.search;
+</script>
+</body>
+</html>
